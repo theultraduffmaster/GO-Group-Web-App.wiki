@@ -1,9 +1,9 @@
 # Welcome to the Work Tracker wiki!
 
 ### Downloads before use
-You'll need to type "go get github.com/gorilla/mux" into Cmder to before using the app
-You'll need to type "github.com/gorilla/securecookie" into Cmder to before using the app
-You'll need to type 
+1. You'll need to type "go get github.com/gorilla/mux" into Cmder to before using the app (without the quotations obviously)
+1. You'll need to type "github.com/gorilla/securecookie" into Cmder to before using the app
+1. You'll need to type "database/sql"  need to type "github.com/go-sql-driver/mysql" into cmder to use 
 
 ### Using the app
 Firstly, you'll need a registered account to sign into the app. Once logged in you can use a small section thats named "your name here" to show a string being wrote back to you as you write into it.
